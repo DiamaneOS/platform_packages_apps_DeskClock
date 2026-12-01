@@ -35,7 +35,7 @@
     <string name="alarm_tomorrow" msgid="131356848787643420">"明天"</string>
     <string name="alarm_today" msgid="7873594221106531654">"今天"</string>
     <string name="alarm_alert_dismiss_text" msgid="4942914605480888820">"關閉"</string>
-    <string name="alarm_missed_title" msgid="3828345099754063392">"聽不到鬧鐘"</string>
+    <string name="alarm_missed_title">已錯過的鬧鐘</string>
     <string name="alarm_missed_text" msgid="6585658367289194023">"<xliff:g id="ALARM_TIME">%1$s</xliff:g> - <xliff:g id="ALARM_LABEL">%2$s</xliff:g>"</string>
     <string name="alarm_alert_snoozed_text" msgid="7064642998528766113">"已延後"</string>
     <plurals name="alarm_alert_snooze_duration">
@@ -44,7 +44,7 @@
     <string name="alarm_alert_off_text" msgid="4472073417593915002">"關閉鬧鐘"</string>
     <string name="alarm_alert_snooze_text" msgid="1774416052207651584">"延遲"</string>
     <plurals name="alarm_alert_snooze_set">
-        <item quantity="other">延遲 <xliff:g id="MINUTES">%d</xliff:g> 分鐘。</item>
+        <item quantity="other">延後 <xliff:g id="minutes">%d</xliff:g> 分鐘。</item>
     </plurals>
     <string name="alarm_alert_snooze_until" msgid="6958013659168344550">"延後到<xliff:g id="TIME">%s</xliff:g>"</string>
     <string name="alarm_alert_predismiss_title" msgid="5723945586913705445">"預定的鬧鐘"</string>
@@ -57,7 +57,7 @@
     <string name="timer_notifications_minutes_seconds" msgid="7059651926379491350">"<xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g>"</string>
     <string name="timer_notifications_hours_seconds" msgid="8168090805113197804">"<xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g>"</string>
     <string name="timer_notifications_hours_minutes_seconds" msgid="4666176878038730417">"<xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES"> %2$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g>"</string>
-    <string name="timer_accessibility_one_minute_added" msgid="6096646178998456004">"計時器延長咗一分鐘，<xliff:g id="TIME">%1$s</xliff:g>"</string>
+    <string name="timer_accessibility_one_minute_added">計時器已延長 1 分鐘，<xliff:g id="TIME">%1$s</xliff:g></string>
     <string name="timer_remaining_single" msgid="6782851171906765864">"尚餘"</string>
     <string name="timer_remaining_multiple" msgid="6052775962092160851">"尚餘"</string>
   <string-array name="alarm_set">
@@ -85,9 +85,7 @@
     <plurals name="minutes_short">
         <item quantity="other"><xliff:g id="NUMBER">%s</xliff:g> 分鐘</item>
     </plurals>
-    <plurals name="seconds">
-        <item quantity="other"><xliff:g id="NUMBER">%s</xliff:g> 秒</item>
-    </plurals>
+    <string name="seconds"><xliff:g id="seconds">%d</xliff:g></string>
     <string name="every_day" msgid="4100909974923444602">"每天"</string>
     <string name="day_concat" msgid="971998564991636532">"、 "</string>
     <string name="loading_widget" msgid="5306242862476796500">"正在載入…"</string>
@@ -190,7 +188,7 @@
     <string name="menu_item_sort_by_gmt_offset" msgid="3120860422682721706">"按時間排序"</string>
     <string name="menu_item_sort_by_name" msgid="1762931290495104106">"按名稱排序"</string>
     <string name="selected_cities_label" msgid="3607479399424246605">"選取的城市"</string>
-    <string name="sw_resume_button" msgid="2569360966002022248">"恢復"</string>
+    <string name="sw_resume_button">繼續</string>
     <string name="sw_reset_button" msgid="6616804728322906117">"重設"</string>
     <string name="sw_start_button" msgid="8373422516681242270">"開始"</string>
     <string name="sw_pause_button" msgid="2422084453454138042">"暫停"</string>
@@ -245,7 +243,7 @@
     <string name="cities_activity_title" msgid="8552462751129256730">"城市"</string>
     <string name="clock_settings" msgid="8317286807280600391">"時鐘"</string>
     <string name="clock_style" msgid="2265011060429742344">"樣式"</string>
-    <string name="display_clock_seconds_pref" msgid="691506643469501643">"顯示時間 (包括秒)"</string>
+    <string name="display_clock_seconds_pref">顯示時間（包括秒）</string>
     <string name="open_date_settings" msgid="7712226973337806152">"變更日期和時間"</string>
   <string-array name="clock_style_entries">
     <item msgid="917900462224167608">"指針"</item>
@@ -257,93 +255,93 @@
     <string name="home_time_zone_title" msgid="807894493443834624">"居住地時區"</string>
     <string name="city_checked" msgid="616847871968019">"已勾選<xliff:g id="CITY_NAME">%s</xliff:g>"</string>
     <string name="city_unchecked" msgid="710212932781145918">"未勾選<xliff:g id="CITY_NAME">%s</xliff:g>"</string>
-  <string-array name="timezone_labels">
-    <item msgid="5495601234086197399">"馬紹爾群島"</item>
-    <item msgid="4196408495909011020">"中途島"</item>
-    <item msgid="1414384194857730006">"夏威夷"</item>
-    <item msgid="2687091371581931926">"阿拉斯加"</item>
-    <item msgid="1922100269679049660">"太平洋時間"</item>
-    <item msgid="7156402158716866161">"蒂華納"</item>
-    <item msgid="1144117502254612241">"亞利桑那"</item>
-    <item msgid="101284182011722637">"奇瓦瓦"</item>
-    <item msgid="689121094232986897">"山區時間"</item>
-    <item msgid="5445331923942302756">"中美洲"</item>
-    <item msgid="2749806434052452351">"中部時間"</item>
-    <item msgid="3997138870229703753">"墨西哥城"</item>
-    <item msgid="5425567073027744888">"薩斯喀徹溫"</item>
-    <item msgid="2877342865396629368">"波哥大"</item>
-    <item msgid="568682398893899670">"東部時間"</item>
-    <item msgid="668135984541863866">"委內瑞拉"</item>
-    <item msgid="3737474220861486223">"大西洋時間 (巴巴多斯)"</item>
-    <item msgid="6279116051273436870">"大西洋時間 (加拿大)"</item>
-    <item msgid="8513382867172014244">"馬瑙斯"</item>
-    <item msgid="7776299003105932407">"聖地牙哥"</item>
-    <item msgid="8636989494746218677">"紐芬蘭"</item>
-    <item msgid="4402541016410147505">"巴西利亞"</item>
-    <item msgid="2251184440733164084">"布宜諾斯艾利斯"</item>
-    <item msgid="6202926618569004969">"格陵蘭"</item>
-    <item msgid="2355275037115290628">"蒙得維的亞"</item>
-    <item msgid="1377549694711708945">"大西洋中部"</item>
-    <item msgid="3457671272126347981">"亞速爾"</item>
-    <item msgid="3659315141063710840">"佛得角群島"</item>
-    <item msgid="1260941741802367635">"卡薩布蘭卡"</item>
-    <item msgid="8275203689687954762">"倫敦、都柏林"</item>
-    <item msgid="5970179539479320905">"阿姆斯特丹、柏林"</item>
-    <item msgid="5396319478750517962">"貝爾格萊德"</item>
-    <item msgid="8688787475056663004">"布魯塞爾"</item>
-    <item msgid="3415827874921681622">"薩拉熱窩"</item>
-    <item msgid="402008965928320066">"溫得和克"</item>
-    <item msgid="6436942724959275569">"非洲西部時間"</item>
-    <item msgid="954536568417204026">"約旦安曼"</item>
-    <item msgid="8932745482008902551">"雅典、伊斯坦布爾"</item>
-    <item msgid="320025725949024510">"黎巴嫩貝魯特"</item>
-    <item msgid="7242083112551905970">"開羅"</item>
-    <item msgid="7241520146011450419">"赫爾辛基"</item>
-    <item msgid="2717065017510546526">"耶路撒冷"</item>
-    <item msgid="8698556287741466553">"明斯克"</item>
-    <item msgid="1797598357342084506">"哈拉雷"</item>
-    <item msgid="5169119919905066998">"巴格達"</item>
-    <item msgid="2615788116201065182">"莫斯科"</item>
-    <item msgid="9084354867885584646">"科威特"</item>
-    <item msgid="1351570519986178268">"奈羅比"</item>
-    <item msgid="7094569580635877460">"德黑蘭"</item>
-    <item msgid="3953138772617909704">"巴庫"</item>
-    <item msgid="2868893113598800752">"第比利斯"</item>
-    <item msgid="7088581865802476373">"埃里溫"</item>
-    <item msgid="1941122257623887992">"杜拜"</item>
-    <item msgid="9194797225058249720">"喀布爾"</item>
-    <item msgid="6486569254364577332">"伊斯蘭堡、卡拉奇"</item>
-    <item msgid="5487724896895412089">"烏拉爾"</item>
-    <item msgid="364906869710826982">"葉卡特琳堡"</item>
-    <item msgid="2106505051751383358">"加爾各答"</item>
-    <item msgid="6851586621581501447">"斯里蘭卡"</item>
-    <item msgid="800438544128213134">"加德滿都"</item>
-    <item msgid="6173621471007643021">"阿斯塔納"</item>
-    <item msgid="8645125891971581128">"仰光"</item>
-    <item msgid="2886407505119737794">"克拉斯諾亞爾斯克"</item>
-    <item msgid="3408222398188107090">"曼谷"</item>
-    <item msgid="4441612937172851228">"北京"</item>
-    <item msgid="4936715789028996930">"香港"</item>
-    <item msgid="4261031143777385525">"伊爾庫茨克"</item>
-    <item msgid="3538060959338191835">"吉隆坡"</item>
-    <item msgid="1438847562643099201">"珀斯"</item>
-    <item msgid="3063913827688244383">"台北"</item>
-    <item msgid="3502757135046564209">"首爾"</item>
-    <item msgid="6107588684519111669">"東京、大阪"</item>
-    <item msgid="4350769099755608471">"雅庫茨克"</item>
-    <item msgid="2422707004533526462">"阿德萊德"</item>
-    <item msgid="1292192084554134339">"達爾文"</item>
-    <item msgid="1320883699470001716">"布里斯本"</item>
-    <item msgid="5137198806146386527">"霍巴特"</item>
-    <item msgid="5920063686933941174">"悉尼、坎培拉"</item>
-    <item msgid="615906039696009425">"海參崴"</item>
-    <item msgid="7738680449356275374">"關島"</item>
-    <item msgid="2882915026380778227">"馬加丹"</item>
-    <item msgid="8255615641810148152">"奧克蘭"</item>
-    <item msgid="3027153773466391728">"斐濟"</item>
-    <item msgid="5911600083231840181">"湯加"</item>
-    <item msgid="5176858645450908751">"雅加達"</item>
-  </string-array>
+    <string-array name="timezone_labels">
+        <item>"馬紹爾群島"</item>
+        <item>"中途島"</item>
+        <item>"夏威夷"</item>
+        <item>"阿拉斯加"</item>
+        <item>"太平洋時間"</item>
+        <item>"蒂華納"</item>
+        <item>"亞利桑那"</item>
+        <item>"奇瓦瓦"</item>
+        <item>"山區時間"</item>
+        <item>"中美洲"</item>
+        <item>"中部時間"</item>
+        <item>"墨西哥城"</item>
+        <item>"薩斯喀徹溫"</item>
+        <item>"波哥大"</item>
+        <item>"東部時間"</item>
+        <item>"委內瑞拉"</item>
+        <item>"大西洋時間（巴巴多斯）"</item>
+        <item>"大西洋時間（加拿大）"</item>
+        <item>"馬瑙斯"</item>
+        <item>"聖地牙哥"</item>
+        <item>"紐芬蘭"</item>
+        <item>"巴西利亞"</item>
+        <item>"布宜諾斯艾利斯"</item>
+        <item>"格陵蘭"</item>
+        <item>"蒙得維的亞"</item>
+        <item>"大西洋中部"</item>
+        <item>"亞速爾"</item>
+        <item>"佛得角群島"</item>
+        <item>"卡薩布蘭卡"</item>
+        <item>"倫敦、都柏林"</item>
+        <item>"阿姆斯特丹、柏林"</item>
+        <item>"貝爾格萊德"</item>
+        <item>"布魯塞爾"</item>
+        <item>"薩拉熱窩"</item>
+        <item>"溫得和克"</item>
+        <item>"非洲西部時間"</item>
+        <item>"約旦安曼"</item>
+        <item>"雅典、伊斯坦布爾"</item>
+        <item>"黎巴嫩貝魯特"</item>
+        <item>"開羅"</item>
+        <item>"赫爾辛基"</item>
+        <item>"耶路撒冷"</item>
+        <item>"明斯克"</item>
+        <item>"哈拉雷"</item>
+        <item>"巴格達"</item>
+        <item>"莫斯科"</item>
+        <item>"科威特"</item>
+        <item>"內羅比"</item>
+        <item>"德黑蘭"</item>
+        <item>"巴庫"</item>
+        <item>"第比利斯"</item>
+        <item>"埃里溫"</item>
+        <item>"杜拜"</item>
+        <item>"喀布爾"</item>
+        <item>"伊斯蘭堡、卡拉奇"</item>
+        <item>"烏拉爾"</item>
+        <item>"葉卡特琳堡"</item>
+        <item>"加爾各答"</item>
+        <item>"斯里蘭卡"</item>
+        <item>"加德滿都"</item>
+        <item>"阿斯塔納"</item>
+        <item>"仰光"</item>
+        <item>"克拉斯諾亞爾斯克"</item>
+        <item>"曼谷"</item>
+        <item>"北京"</item>
+        <item>"香港"</item>
+        <item>"伊爾庫茨克"</item>
+        <item>"吉隆坡"</item>
+        <item>"珀斯"</item>
+        <item>"台北"</item>
+        <item>"首爾"</item>
+        <item>"東京、大阪"</item>
+        <item>"雅庫茨克"</item>
+        <item>"阿德萊德"</item>
+        <item>"達爾文"</item>
+        <item>"布里斯本"</item>
+        <item>"霍巴特"</item>
+        <item>"悉尼、坎培拉"</item>
+        <item>"海參崴"</item>
+        <item>"關島"</item>
+        <item>"馬加丹"</item>
+        <item>"奧克蘭"</item>
+        <item>"斐濟"</item>
+        <item>"湯加"</item>
+        <item>"雅加達"</item>
+    </string-array>
     <string name="shortcut_new_alarm_short" msgid="3490418929139725538">"新鬧鐘"</string>
     <string name="shortcut_new_alarm_long" msgid="4778064830147981089">"建立新鬧鐘"</string>
     <string name="shortcut_new_timer_short" msgid="3793414543219297884">"新計時器"</string>
@@ -368,12 +366,12 @@
     <string name="timers_in_use" msgid="5570729467344408506">"<xliff:g id="NUMBER">%d</xliff:g> 個計時器"</string>
     <string name="screensaver_settings" msgid="1780742944194267226">"螢幕保護設定"</string>
     <string name="night_mode_title" msgid="5983813889469616299">"夜間模式"</string>
-    <string name="night_mode_summary" msgid="1017350187324162631">"螢幕亮度非常低 (昏暗的室內環境適用)"</string>
+    <string name="night_mode_summary">螢幕亮度非常低（昏暗的室內環境適用）</string>
     <string name="expand_alarm" msgid="7392616528943305020">"展開鬧鐘"</string>
     <string name="collapse_alarm" msgid="3561772046433483980">"收合鬧鐘"</string>
     <string name="alarm_undo" msgid="5710042601177655254">"復原"</string>
     <string name="alarm_deleted" msgid="6131529309389084785">"已刪除鬧鐘"</string>
-    <string name="world_day_of_week_label" msgid="5911196322328341288">"/ <xliff:g id="LABEL">%s</xliff:g>"</string>
+    <string name="world_day_of_week_label"> / <xliff:g id="label">%s</xliff:g></string>
     <string name="world_time_ahead" msgid="625559988238637652">"早 <xliff:g id="TIME">%1$s</xliff:g>"</string>
     <string name="world_time_behind" msgid="5395771290726167865">"遲 <xliff:g id="TIME">%1$s</xliff:g>"</string>
     <string name="world_hours_minutes_ahead" msgid="5132012793021696377">"早 <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
